@@ -1,0 +1,21 @@
+:root { color: #172332; background: #f3f6fa; font: 16px/1.6 system-ui, sans-serif; }
+body { margin: 0; }
+header { padding: 1rem max(1.25rem, calc((100% - 48rem) / 2)); background: #122738; color: #fff; font-weight: 700; }
+main { max-width: 48rem; margin: 2rem auto; padding: 0 1.25rem; }
+ul { padding: 0; list-style: none; }
+li { margin-bottom: .75rem; border: 1px solid #cbd6e1; border-radius: .5rem; background: #fff; }
+summary { cursor: pointer; padding: .8rem 1rem; font-weight: 650; }
+summary span { margin-left: 1rem; color: #346355; font-size: .875rem; text-transform: capitalize; }
+.statement { margin: 0; padding: 0 1rem 1rem; white-space: pre-wrap; }
+button { padding: .4rem .8rem; font: inherit; cursor: pointer; }
+.account { padding: 1rem; border: 1px solid #cbd6e1; border-radius: .5rem; background: #fff; }
+.account form { display: flex; flex-wrap: wrap; gap: .75rem; align-items: end; }
+.account input { display: block; max-width: 100%; padding: .4rem; font: inherit; }
+.account > button { margin-left: .75rem; }
+.example { margin: 0 1rem 1rem; }
+.example pre { margin: .25rem 0 .5rem; padding: .5rem; overflow-x: auto; background: #f3f6fa; }
+.judge { padding: 1rem; border-top: 1px solid #cbd6e1; }
+.judge label { display: block; margin-bottom: .75rem; }
+.judge select { display: block; padding: .25rem; font: inherit; }
+.judge textarea { display: block; box-sizing: border-box; width: 100%; font: .9rem/1.5 monospace; }
+.judge pre { overflow-x: auto; padding: .5rem; background: #f3f6fa; }
